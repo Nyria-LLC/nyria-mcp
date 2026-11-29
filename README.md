@@ -125,6 +125,7 @@ Code can send alerts to a strategy without an MCP client. Every strategy has its
 - [Connect an AI agent to Nyria (MCP) in the docs](https://docs.nyria.io/alerts/mcp)
 - [Nyria MCP page](https://nyria.io/signals/mcp)
 - [Paper trading on Nyria](https://docs.nyria.io/paper-trading)
+- [Crypto bot platform with minimal fees](https://nyria.io/guides/nyria-crypto-bot-platform-minimal-fees): run a crypto bot script through Nyria; plans follow your total entry allocation, with no per-bot fees
 - [Nyria](https://nyria.io)
 
 Paper is free. Live trading from $15 a month. Nyria is software, not a broker-dealer or an adviser, and trading involves risk of loss. See the [risk disclosure](https://docs.nyria.io/risk-disclosure).
