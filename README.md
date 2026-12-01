@@ -1,10 +1,28 @@
 # Nyria MCP server
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/nyria-llc-nyria-mcp-1a2wsm?v=d7074a42ff68a3aa9217c2e653a58164)](https://m8ven.ai/mcp/nyria-llc-nyria-mcp-1a2wsm?s=readme)
+[![Nyria MCP connector](https://glama.ai/mcp/connectors/io.github.Nyria-LLC/nyria/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nyria-LLC/nyria)
+[![Official MCP registry](https://img.shields.io/badge/MCP%20registry-io.github.Nyria--LLC%2Fnyria-2ea44f)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Nyria-LLC/nyria)
+[![Streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-3776AB)](#auth)
+[![GitHub stars](https://img.shields.io/github/stars/Nyria-LLC/nyria-mcp?style=flat)](https://github.com/Nyria-LLC/nyria-mcp/stargazers)
 
 Nyria's MCP server lets Claude, ChatGPT, Cursor, Claude Code or any other MCP client send trade alerts to a Nyria strategy. A bot on that strategy places each alert as an order at your broker, such as Charles Schwab, Alpaca, tastytrade, Tradier, Coinbase or Kraken. A bot can also fill it on Nyria Paper, the free simulator. Alert to order, sub-second.
 
 Endpoint: `https://api.nyria.io/mcp` (Streamable HTTP, hosted by Nyria, nothing to install)
+
+![Listing the tools the hosted Nyria MCP server offers](docs/demo/demo.gif)
+
+## Try it in 30 seconds
+
+No account and no token. The tool list reads without one.
+
+```sh
+git clone https://github.com/Nyria-LLC/nyria-mcp.git
+cd nyria-mcp
+sh examples/list-tools.sh
+```
+
+The script makes one `tools/list` call to the hosted endpoint and prints the eight tools. Seven are read-only and `nyria_send_alert` is the one that places orders. Calling any of them needs a strategy token, covered in the quickstart below.
 
 ## Questions
 
