@@ -144,6 +144,16 @@ Code can send alerts to a strategy without an MCP client. Every strategy has its
 
 [Nyria-LLC/ai-trading-bot-starter](https://github.com/Nyria-LLC/ai-trading-bot-starter) has `CLAUDE.md`, `AGENTS.md`, Cursor rules and prompts for writing a Pine Script v6 strategy and testing it on paper through this server. [Nyria-LLC/trading-alert-examples](https://github.com/Nyria-LLC/trading-alert-examples) has alert messages checked against Nyria's alert tester.
 
+## Guides
+
+How an AI agent connects to each broker through this server:
+
+- [Charles Schwab with MCP](https://nyria.io/automate/mcp-to-schwab)
+- [Alpaca with MCP](https://nyria.io/automate/mcp-to-alpaca)
+- [tastytrade with MCP](https://nyria.io/automate/mcp-to-tastytrade)
+- [Tradier with MCP](https://nyria.io/automate/mcp-to-tradier)
+- [Nyria Paper with MCP](https://nyria.io/automate/mcp-to-paper)
+
 ## Links
 
 - [Connect an AI agent to Nyria (MCP) in the docs](https://docs.nyria.io/alerts/mcp)
