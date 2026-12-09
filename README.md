@@ -70,6 +70,12 @@ Cursor, in `~/.cursor/mcp.json` or `.cursor/mcp.json`. Set `NYRIA_MCP_TOKEN` in 
 }
 ```
 
+Gemini CLI installs the server as an extension. It asks for the strategy token and keeps it in the system keychain:
+
+```sh
+gemini extensions install https://github.com/Nyria-LLC/nyria-mcp
+```
+
 4. Ask your agent: "Run nyria_list_bots, then preview an alert to buy SPY. Send nothing."
 
 Claude.ai and Claude Desktop take a custom connector with the URL `https://api.nyria.io/mcp/YOUR_TOKEN`. Step-by-step guides: [Claude](https://nyria.io/guides/connect-claude-to-nyria-mcp), [Cursor](https://nyria.io/guides/connect-cursor-to-nyria-mcp) and [ChatGPT](https://nyria.io/guides/connect-chatgpt-to-nyria-mcp).

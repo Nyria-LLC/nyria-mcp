@@ -1,0 +1,22 @@
+{
+  "name": "nyria",
+  "version": "1.0.0",
+  "description": "Send trade alerts from Gemini CLI to a Nyria strategy. A Nyria bot places each alert as an order at your broker, or on Nyria Paper, the free simulator.",
+  "settings": [
+    {
+      "name": "Nyria strategy token",
+      "description": "MCP token for one Nyria strategy. Copy it from the strategy's Integration tab (MCP).",
+      "envVar": "NYRIA_MCP_TOKEN",
+      "sensitive": true
+    }
+  ],
+  "mcpServers": {
+    "nyria": {
+      "httpUrl": "https://api.nyria.io/mcp",
+      "headers": {
+        "Authorization": "Bearer ${NYRIA_MCP_TOKEN}"
+      }
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
