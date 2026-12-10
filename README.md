@@ -136,7 +136,7 @@ Live:
 
 In beta: Robinhood, Webull, E*TRADE, Robinhood Crypto, Public, Bybit, Binance US, Coinbase US, Crypto.com Exchange, Gemini, KuCoin, Bitget, OANDA, Trading 212, Gate, HTX, BingX, Bitfinex, Bitstamp, Deribit, Bitvavo, Phemex, WOO X, BitMart, XT.COM, CoinEx, WhiteBIT, Poloniex, LBank and Bitso. Forex runs only through OANDA. Perps also trade on Bybit and BingX.
 
-Coming soon: TradeStation.
+Coming soon: TradeStation and Rithmic.
 
 The current list is at [nyria.io/facts](https://nyria.io/facts).
 
