@@ -5,8 +5,9 @@
 [![Official MCP registry](https://img.shields.io/badge/MCP%20registry-io.github.Nyria--LLC%2Fnyria-2ea44f)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Nyria-LLC/nyria)
 [![Streamable HTTP](https://img.shields.io/badge/transport-streamable%20HTTP-3776AB)](#auth)
 [![GitHub stars](https://img.shields.io/github/stars/Nyria-LLC/nyria-mcp?style=flat)](https://github.com/Nyria-LLC/nyria-mcp/stargazers)
+[![Nyria MCP server on AI Agents Listing](https://aiagentslisting.com/nyria-mcp-server/badge.svg?claim=687f98b74dd38a8f1a8ed6accf20910a)](https://aiagentslisting.com/mcp/nyria-mcp-server)
 
-Nyria's MCP server lets Claude, ChatGPT, Cursor, Claude Code or any other MCP client send trade alerts to a Nyria strategy. A bot on that strategy places each alert as an order at your broker, such as Charles Schwab, Alpaca, tastytrade, Tradier, Coinbase or Kraken. A bot can also fill it on Nyria Paper, the free simulator. Alert to order, sub-second.
+Nyria's MCP server lets Claude, ChatGPT, Cursor, Claude Code or any other MCP client send trade alerts to a Nyria strategy. A bot on that strategy places each alert as an order at your broker, such as Charles Schwab, Alpaca, tastytrade, Tradier, Coinbase or Kraken (the full list is under Brokers). A bot can also fill it on Nyria Paper, the free simulator. Alert to order, sub-second.
 
 Endpoint: `https://api.nyria.io/mcp` (Streamable HTTP, hosted by Nyria, nothing to install)
 
@@ -123,14 +124,21 @@ The bot sets the order size. Nyria places market and limit orders, and exits are
 
 ## Brokers
 
-A bot places orders for stocks, options, futures, crypto spot and perps at the broker it runs on.
+A bot places orders for stocks, options up to 4 legs, futures, crypto spot and perps at the broker it runs on.
+
+Live:
 
 - Stocks and options: Alpaca, Charles Schwab, tastytrade, Tradier
 - Futures: tastytrade, Tradovate
 - Crypto spot: Alpaca, Binance, Coinbase, Kraken, MEXC, OKX
 - Perps: Hyperliquid, Kraken Futures, My Funded Perps
 - Nyria Paper: the free simulator, with no broker needed
-- Also connecting: Webull, Robinhood, Robinhood Crypto, E*TRADE, Gemini, Binance US, Coinbase US
+
+In beta: Robinhood, Webull, E*TRADE, Robinhood Crypto, Public, Bybit, Binance US, Coinbase US, Crypto.com Exchange, Gemini, KuCoin, Bitget, OANDA, Trading 212, Gate, HTX, BingX, Bitfinex, Bitstamp, Deribit, Bitvavo, Phemex, WOO X, BitMart, XT.COM, CoinEx, WhiteBIT, Poloniex, LBank and Bitso. Forex runs only through OANDA. Perps also trade on Bybit and BingX.
+
+Coming soon: TradeStation.
+
+The current list is at [nyria.io/facts](https://nyria.io/facts).
 
 ## Webhook and REST API
 
