@@ -1,5 +1,7 @@
 # Nyria MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nyria-llc-nyria-mcp-74715343/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nyria-llc-nyria-mcp-74715343)
+
 [![M8ven Score](https://m8ven.ai/badge/mcp/nyria-llc-nyria-mcp-1a2wsm?v=d7074a42ff68a3aa9217c2e653a58164)](https://m8ven.ai/mcp/nyria-llc-nyria-mcp-1a2wsm?s=readme)
 [![Nyria MCP connector](https://glama.ai/mcp/connectors/io.github.Nyria-LLC/nyria/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Nyria-LLC/nyria)
 [![Official MCP registry](https://img.shields.io/badge/MCP%20registry-io.github.Nyria--LLC%2Fnyria-2ea44f)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Nyria-LLC/nyria)
