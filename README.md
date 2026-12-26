@@ -136,9 +136,9 @@ Live:
 - Perps: Hyperliquid, Kraken Futures, My Funded Perps
 - Nyria Paper: the free simulator, with no broker needed
 
-In beta: Robinhood, Webull, E*TRADE, Robinhood Crypto, Public, Bybit, Binance US, Coinbase US, Crypto.com Exchange, Gemini, KuCoin, Bitget, OANDA, Trading 212, Gate, HTX, BingX, Bitfinex, Bitstamp, Deribit, Bitvavo, Phemex, WOO X, BitMart, XT.COM, CoinEx, WhiteBIT, Poloniex, LBank and Bitso. Forex runs only through OANDA. Perps also trade on Bybit and BingX.
+In beta: Robinhood, Webull, E*TRADE, Robinhood Crypto, Public, Bybit, Binance US, Coinbase US, Crypto.com Exchange, Gemini, KuCoin, Bitget, Trading 212, Gate, HTX, BingX, Bitfinex, Bitstamp, Deribit, Bitvavo, Phemex, WOO X, XT.COM, WhiteBIT, Poloniex, LBank and Bitso. Perps also trade on Bybit and BingX.
 
-Coming soon: TradeStation and Rithmic.
+Coming soon: TradeStation, Rithmic and OANDA.
 
 The current list is at [nyria.io/facts](https://nyria.io/facts).
 
