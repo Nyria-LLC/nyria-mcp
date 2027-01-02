@@ -162,6 +162,7 @@ How an AI agent connects to each broker through this server:
 - [Alpaca with MCP](https://nyria.io/automate/mcp-to-alpaca)
 - [tastytrade with MCP](https://nyria.io/automate/mcp-to-tastytrade)
 - [Tradier with MCP](https://nyria.io/automate/mcp-to-tradier)
+- [E\*TRADE with MCP](https://nyria.io/automate/mcp-to-etrade)
 - [Nyria Paper with MCP](https://nyria.io/automate/mcp-to-paper)
 
 ## Links
